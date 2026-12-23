@@ -1,5 +1,7 @@
 # Student ID Benefits
 
+**Live site: https://student-id-benefits.vercel.app**
+
 See what your student ID gets you in India: free software, bus and metro passes, flight fares, cheaper music, laptop discounts and more.
 
 ![The student ID card next to a sheet of benefits](docs/home.png)
